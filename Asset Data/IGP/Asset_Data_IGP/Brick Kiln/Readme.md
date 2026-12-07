@@ -56,7 +56,7 @@ This work was supported by:
 
 ---
 
-### **Special Gratitude**
+### **Acknowledgement**
 
 To [Prof Doreen Boyd](https://www.nottingham.ac.uk/geography/people/doreen.boyd) and her team, for generously sharing data that contributed to our brick-kiln detection model and enabled coverage across the entire Indo-Gangetic Plain.
 
