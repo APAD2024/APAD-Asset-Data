@@ -58,9 +58,7 @@ This work was supported by:
 
 ### **Special Gratitude**
 
-Special thanks to **@DozBoyd** and the UNDP GeoAI initiative for providing India-wide foundational kiln datasets.
-
-Dataset: [https://geo-ai.undp.org.in/](https://geo-ai.undp.org.in/)
+To [Prof Doreen Boyd](https://www.nottingham.ac.uk/geography/people/doreen.boyd) and her team, for generously sharing data that contributed to our brick-kiln detection model and enabled coverage across the entire Indo-Gangetic Plain.
 
 ---
 
